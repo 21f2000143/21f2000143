@@ -13,10 +13,12 @@
 
 ## 👋 About me
 
-I'm **Sachin Kumar** — a dynamic web developer passionate about building useful, innovative solutions. I enjoy learning new tools and adapting them to real problems, from full-stack web applications to machine-learning experiments and data-focused research.
+I'm **Sachin Kumar** — PRS-I |Full Stack Developer | CSE Graduate | Pursuing Programming and Data Science at IIT Madras BS Degree🎓
+
+Project Research Scientist I @NIESR, working in bioinformatics with the collaboration of School of Computer Sciences and School of Biological Sciences. Exploring AI based cancer prognosis, Interested in Development, AI, Data Science and Programming. A consistent learner.
 
 A few themes you'll find across my work:
-
+- 🔬 **Project Research Scientist-I @NISER:** AI-Enhanced Predictive Modeling of Oncogenic Crosstalk and Prognosis: Unraveling the Regulatory Network of IQGAP1, IQGAP2, EEF1A2, and FRG1 protein complex in Breast Cancer Progression.
 - 🌐 **Web development:** building practical applications and exploring frontend/backend integrations.
 - 🤖 **Machine learning:** learning and applying deep-learning and predictive-modeling techniques.
 - 🧬 **Computational biology:** exploring gene-expression data, biomarkers, and reproducible analysis.
