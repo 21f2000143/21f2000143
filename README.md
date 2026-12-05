@@ -29,7 +29,7 @@ My recent projects include auditing survival models and gene-signature analyses,
 ## 🛠️ Tools I've worked with
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,js,vue,flask,html,css,sqlite,docker&perline=9" alt="Python, PyTorch, JavaScript, Vue, Flask, HTML, CSS, SQLite, and Docker" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,js,vue,flask,html,css,sqlite&perline=8" alt="Python, PyTorch, JavaScript, Vue, Flask, HTML, CSS, and SQLite" />
 </div>
 
 <p align="center">
